@@ -1,77 +1,132 @@
-# Sigma-web-dev-Course-Progress-
-
-
-
-Sigma Web Development Course — Full-Stack Web Development
+SIGMA WEB DEVELOPMENT COURSE — FULL-STACK WEB DEVELOPMENT
 
 A comprehensive web development course focused on learning modern web development from the basics to full-stack application development.
 
-HTML — Website Structure
-• HTML5 fundamentals and document structure
-• Headings, paragraphs, links and lists
-• Images, audio and video
-• Tables and forms
-• Input fields and buttons
-• HTML attributes
-• Semantic HTML
-• Div and span
-• Form validation
-• HTML5 features
-• Basic accessibility
+1. HTML — WEBSITE STRUCTURE
 
-CSS — Website Design
-• CSS syntax and selectors
-• Colors, backgrounds and fonts
-• Text styling
-• Width, height, margin and padding
-• Box model
-• Borders and shadows
-• Display and positioning
+HTML (HyperText Markup Language) is used to create the basic structure and content of websites.
+
+Topics Covered:
+• HTML5 Fundamentals
+• Basic HTML Document Structure
+• Headings and Paragraphs
+• Links and Navigation
+• Images, Audio and Video
+• Lists and Tables
+• Forms and Input Fields
+• Buttons
+• HTML Attributes
+• Div and Span
+• Semantic HTML
+• Form Validation
+• HTML5 Features
+• Basic Accessibility
+
+HTML provides the foundation and structure of every website.
+
+2. CSS — WEBSITE DESIGN
+
+CSS (Cascading Style Sheets) is used to design, style and create responsive websites.
+
+Topics Covered:
+• CSS Syntax
+• Selectors
+• Colors and Backgrounds
+• Fonts and Text Styling
+• Width and Height
+• Margin and Padding
+• CSS Box Model
+• Borders and Shadows
+• Display Properties
+• Positioning
 • Flexbox
 • CSS Grid
-• Responsive web design
-• Media queries
-• Transitions and animations
-• Hover effects
-• Modern website layouts
+• Responsive Web Design
+• Media Queries
+• Transitions
+• Animations
+• Hover Effects
+• Modern Website Layouts
 
-JavaScript — Programming and Interactivity
-• Variables, constants and data types
-• Operators and conditions
-• Loops and functions
-• Arrow functions
-• Arrays and objects
-• Strings and array methods
-• map(), filter() and reduce()
-• DOM manipulation
-• Events and event listeners
-• Form handling
+CSS transforms the basic HTML structure into an attractive and professional user interface.
+
+3. JAVASCRIPT — PROGRAMMING AND INTERACTIVITY
+
+JavaScript is used to add logic, functionality and interactivity to websites.
+
+Topics Covered:
+• Variables and Constants
+• Data Types
+• Operators
+• Conditional Statements
+• Loops
+• Functions
+• Arrow Functions
+• Arrays
+• Objects
+• Strings
+• Array Methods
+• map()
+• filter()
+• reduce()
+• DOM Manipulation
+• Events
+• Event Listeners
+• Form Handling
 • JSON
 • Fetch API
-• Promises and async/await
+• Promises
+• async/await
 • APIs
-• Error handling
+• Error Handling
 • Modern ES6+ JavaScript
 
-Node.js — Backend Development
+JavaScript makes websites dynamic, interactive and functional.
+
+4. NODE.JS — BACKEND DEVELOPMENT
+
+Node.js allows JavaScript to run outside the browser and is used to develop the server-side of web applications.
+
+Topics Covered:
 • Introduction to Node.js
-• Running JavaScript outside the browser
-• npm and packages
+• JavaScript Runtime Environment
+• npm and Packages
 • Modules
-• File system
-• Creating servers
-• HTTP requests and responses
+• File System
+• Creating Servers
+• HTTP Requests and Responses
 • Routing
-• Backend logic
+• Backend Logic
 • REST APIs
 • Middleware
-• Environment variables
-• Authentication concepts
-• Database connectivity
+• Environment Variables
+• Authentication Concepts
+• Database Connectivity
 
-Full-Stack Web Development
+Node.js connects the frontend with the backend and allows applications to process data and communicate with databases.
+
+5. FULL-STACK WEB DEVELOPMENT
+
+The complete learning path:
+
 HTML → CSS → JavaScript → Node.js → APIs → Database → Full-Stack Projects
 
-With these technologies, you can build portfolio websites, login and registration systems, e-commerce websites, blogs, dashboards, student management systems, REST APIs, chat applications and complete full-stack web applications.
+By combining these technologies, you can build complete and functional web applications.
 
-Goal: Build a strong foundation in frontend and backend development and progress toward becoming a professional Full-Stack Web Developer.
+PROJECTS YOU CAN BUILD:
+
+• Personal Portfolio Websites
+• Business Websites
+• Login and Registration Systems
+• E-Commerce Websites
+• Blog Applications
+• Student Management Systems
+• Admin Dashboards
+• REST APIs
+• Chat Applications
+• Dynamic Web Applications
+• Full-Stack Web Applications
+
+FINAL GOAL:
+
+The Sigma Web Development Course provides a strong foundation in Frontend and Backend Development and helps you progress from a beginner to a Full-Stack Web Developer capable of creating modern, responsive, interactive and server-powered web applications.
